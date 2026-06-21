@@ -1,0 +1,17 @@
+{
+  "class": "2",
+  "rank": 1,
+  "title": "Redox-driven CO2-to-CO conversion over Ni/CeO2 catalysts: role of oxygen vacancies and weakened metal-support interaction",
+  "doi": "https://doi.org/10.1016/j.ijhydene.2026.153729",
+  "source": "Abstract",
+  "analysis": {
+    "reducibility_data": {
+      "present": false,
+      "evidence": "Evidence of oxygen vacancy formation or reducibility is not provided."
+    },
+    "tof_data": {
+      "present": false,
+      "evidence": "TOF (Turnover Frequency) is not explicitly given; however, sufficient data such as conversion rates, catalyst mass, number of active sites is available to calculate it."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "class": "5",
+  "rank": 4,
+  "title": "Modulating Copper Dispersion and Active Cu0/Cu+ Sites in Cu/CeO2 Catalysts Through Controlled Calcination Atmosphere for Efficient 5-Hydroxymethylfurfural Hydrogenation",
+  "doi": "https://doi.org/10.1002/cssc.202502450",
+  "source": "Abstract",
+  "analysis": {
+    "reducibility_data": {
+      "present": false,
+      "evidence": "Evidence of oxygen vacancy formation or reducibility is lacking."
+    },
+    "tof_data": {
+      "present": false,
+      "evidence": "Sufficient data for calculation of turnover frequency is absent."
+    }
+  }
+}

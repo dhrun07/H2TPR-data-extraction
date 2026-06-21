@@ -1,0 +1,17 @@
+{
+  "class": "5",
+  "rank": 2,
+  "title": "Toward Robust Single-Atom CeOx on Ni via SMSI-Induced Redispersion of CeO2 Nanoparticles for Enhanced Phenolic Hydrogenation",
+  "doi": "https://doi.org/10.1021/acscatal.6c00400",
+  "source": "Abstract",
+  "analysis": {
+    "reducibility_data": {
+      "present": false,
+      "evidence": "XPS or H2-TPR data is not mentioned."
+    },
+    "tof_data": {
+      "present": false,
+      "evidence": "TOF data is not provided or calculated based on available data."
+    }
+  }
+}

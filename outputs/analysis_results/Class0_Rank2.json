@@ -1,0 +1,17 @@
+{
+  "class": "0",
+  "rank": 2,
+  "title": "Enhancing CO oxidation stability of Ru/CeO2 catalysts via precursor phase transformation-induced strong metal-support interaction",
+  "doi": "https://doi.org/10.1016/j.apcata.2025.120486",
+  "source": "Abstract",
+  "analysis": {
+    "reducibility_data": {
+      "present": false,
+      "evidence": "Evidence of oxygen vacancy formation or reducibility is not provided."
+    },
+    "tof_data": {
+      "present": false,
+      "evidence": "TOF data is not explicitly given; however, sufficient data exists to calculate it based on the provided information."
+    }
+  }
+}

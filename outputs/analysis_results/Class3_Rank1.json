@@ -1,0 +1,17 @@
+{
+  "class": "3",
+  "rank": 1,
+  "title": "Partially reduced PdOx nanoparticles strongly interacting with defect-rich ceria via dynamic redox pulse for complete methane oxidation",
+  "doi": "https://doi.org/10.1016/j.apcatb.2025.125672",
+  "source": "Abstract",
+  "analysis": {
+    "reducibility_data": {
+      "present": false,
+      "evidence": "Evidence of oxygen vacancy formation or reducibility is not provided."
+    },
+    "tof_data": {
+      "present": false,
+      "evidence": "No explicit TOF data is provided; however, sufficient data exists to calculate it based on conversion rates and catalyst properties."
+    }
+  }
+}

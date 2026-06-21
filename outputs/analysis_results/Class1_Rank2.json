@@ -1,0 +1,17 @@
+{
+  "class": "1",
+  "rank": 2,
+  "title": "Unraveling the Role of CeO2 Facets in Regulating the Dispersion, Stability, and Activity of Cu Sub-Nanometer Clusters for Water\u2212Gas Shift Reaction",
+  "doi": "https://doi.org/10.1021/acscatal.6c00809",
+  "source": "Abstract",
+  "analysis": {
+    "reducibility_data": {
+      "present": false,
+      "evidence": "XPS or H2-TPR data is not provided."
+    },
+    "tof_data": {
+      "present": false,
+      "evidence": "Sufficient data is not provided to calculate Turnover Frequency."
+    }
+  }
+}

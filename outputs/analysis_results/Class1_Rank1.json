@@ -1,0 +1,17 @@
+{
+  "class": "1",
+  "rank": 1,
+  "title": "Facet-Dependent Electronic Metal-Support Interaction on Ni/CeO2 Catalysts for the Water-Gas Shift Reaction",
+  "doi": "https://doi.org/10.1002/smll.73440",
+  "source": "Abstract",
+  "analysis": {
+    "reducibility_data": {
+      "present": false,
+      "evidence": "XPS and CO-DRIFTS results reveal strong EMSI but no direct evidence of reducibility."
+    },
+    "tof_data": {
+      "present": false,
+      "evidence": "TOF not provided; sufficient data exists for comparison between surfaces."
+    }
+  }
+}
